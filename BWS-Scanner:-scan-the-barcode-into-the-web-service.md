@@ -1,4 +1,3 @@
-BWS Scanner: scan the barcode into the web service
 
 **Privacy Policy**
 
