@@ -47,9 +47,9 @@ I want to inform users of this Service that these third parties have access to y
 
 I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
 
-**Required permissions**
+**Service required permissions**
 
-*   Camera access is required to get bar codes;
+*   Camera access is required to scan bar codes;
 *   Access to flash needed when insufficient lighting;
 *   Internet/lan access is required to transmit scanned barcodes to web/http service.
 
@@ -117,3 +117,13 @@ This privacy policy page was created at [privacypolicytemplate.net](https://priv
 * Чтобы помочь нам в анализе использования нашего программного продукта.
 
 Я информирую пользователей этого программного продукта о том, что эти третьи стороны имеют доступ к вашей личной информации, в объемах указанных в данной политике конфиденциальности, чтобы выполнять поставленные перед ними задачи от нашего имени. Однако они обязаны не раскрывать и не использовать информацию для каких-либо других целей.
+
+**Безопасность**
+
+Я ценю ваше доверие к предоставлению нам вашей личной информации, поэтому мы стремимся использовать коммерчески приемлемые средства ее защиты. Но помните, что ни один метод передачи через Интернет или метод электронного хранения не является на 100% безопасным и надежным, и я не могу гарантировать его абсолютную безопасность.
+
+**Необходимые разрешения для программного продукта**
+
+* Доступ к камере необходим для сканирования штрих-кодов;
+* Доступ к вспышке нужен при недостаточном освещении;
+* Доступ к Интернету / локальной сети необходим для передачи отсканированных штрих-кодов в веб-службу / службу HTTP.
