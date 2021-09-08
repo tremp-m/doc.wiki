@@ -92,8 +92,9 @@ If you have any questions or suggestions about my Privacy Policy, do not hesitat
 
 Ссылка на политику конфиденциальности сторонних поставщиков услуг, используемых приложением
 
-* [Сервисы Google Play] (https://www.google.com/policies/privacy/)
-* [Firebase Crashlytics] (https://firebase.google.com/support/privacy/)
+*   [Google Play Services](https://www.google.com/policies/privacy/)
+*   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+
 
 **Данные журнала логирования**
 
@@ -126,7 +127,7 @@ If you have any questions or suggestions about my Privacy Policy, do not hesitat
 * Доступ к вспышке нужен при недостаточном освещении;
 * Доступ к Интернету / локальной сети необходим для передачи отсканированных штрих-кодов в веб-службу / службу HTTP.
 
-** Ссылки на другие сайты **
+**Ссылки на другие сайты**
 
 Этот программный продукт может содержать ссылки на другие сайты. Если вы нажмете на стороннюю ссылку, вы будете перенаправлены на этот сайт. Обратите внимание, что этими внешними сайтами я не управляю. Поэтому я настоятельно рекомендую вам ознакомиться с Политикой конфиденциальности этих веб-сайтов. Я не контролирую и не несу ответственности за контент, политику конфиденциальности или действия любых сторонних сайтов или служб.
 
