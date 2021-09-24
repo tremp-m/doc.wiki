@@ -2,9 +2,9 @@
 
 **Terms & Conditions**
 
-By downloading or using the app, these terms will automatically apply to you – you should make sure therefore that you read them carefully before using the app. You’re not allowed to copy, or modify the app, any part of the app, or our trademarks in any way. You’re not allowed to attempt to extract the source code of the app, and you also shouldn’t try to translate the app into other languages, or make derivative versions. The app itself, and all the trade marks, copyright, database rights and other intellectual property rights related to it, still belong to [Developer/Company name].
+By downloading or using the app, these terms will automatically apply to you – you should make sure therefore that you read them carefully before using the app. You’re not allowed to copy, or modify the app, any part of the app, or our trademarks in any way. You’re not allowed to attempt to extract the source code of the app, and you also shouldn’t try to translate the app into other languages, or make derivative versions. The app itself, and all the trade marks, copyright, database rights and other intellectual property rights related to it, still belong to Makarenkov Oleg (MakarenkovOV@gmail.com).
 
-[Developer/Company name] is committed to ensuring that the app is as useful and efficient as possible. For that reason, we reserve the right to make changes to the app or to charge for its services, at any time and for any reason. We will never charge you for the app or its services without making it very clear to you exactly what you’re paying for.
+I am committed to ensuring that the app is as useful and efficient as possible. For that reason, we reserve the right to make changes to the app or to charge for its services, at any time and for any reason. We will never charge you for the app or its services without making it very clear to you exactly what you’re paying for.
 
 The BWS Scanner: scan the barcode into the web service app stores and processes personal data that you have provided to us, in order to provide [my/our] Service. It’s your responsibility to keep your phone and access to the app secure. We therefore recommend that you do not jailbreak or root your phone, which is the process of removing software restrictions and limitations imposed by the official operating system of your device. It could make your phone vulnerable to malware/viruses/malicious programs, compromise your phone’s security features and it could mean that the BWS Scanner: scan the barcode into the web service app won’t work properly or at all.
 
@@ -34,3 +34,11 @@ These terms and conditions are effective as of 2021-09-08
 **Contact Us**
 
 If you have any questions or suggestions about [my/our] Terms and Conditions, do not hesitate to contact [me/us] at Makarenkov.O.V@gmail.com.
+
+# RUSSIAN version
+
+**Условия и положения**
+
+При загрузке или использовании приложения эти условия автоматически применяются к вам - поэтому вы должны внимательно прочитать их перед использованием приложения. Вам не разрешается каким-либо образом копировать или изменять приложение, любую его часть или наши товарные знаки. Вам не разрешается пытаться извлечь исходный код приложения, а также не следует пытаться переводить приложение на другие языки или создавать производные версии. Само приложение и все товарные знаки, авторские права, права на базы данных и другие связанные с ним права интеллектуальной собственности по-прежнему принадлежат Макаренкову Олегу.
+
+Я стремлюсь к тому, чтобы приложение было максимально полезным и эффективным. По этой причине мы оставляем за собой право вносить изменения в приложение или взимать плату за его услуги в любое время и по любой причине. Мы никогда не будем взимать с вас плату за приложение или его услуги, не указав вам, за что именно вы платите.
