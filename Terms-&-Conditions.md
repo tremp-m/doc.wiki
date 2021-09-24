@@ -19,21 +19,21 @@ You should be aware that there are certain things that I will not take responsib
 
 If you’re using the app outside of an area with Wi-Fi, you should remember that your terms of the agreement with your mobile network provider will still apply. As a result, you may be charged by your mobile provider for the cost of data for the duration of the connection while accessing the app, or other third party charges. In using the app, you’re accepting responsibility for any such charges, including roaming data charges if you use the app outside of your home territory (i.e. region or country) without turning off data roaming. If you are not the bill payer for the device on which you’re using the app, please be aware that we assume that you have received permission from the bill payer for using the app.
 
-Along the same lines, [Developer/Company name] cannot always take responsibility for the way you use the app i.e. You need to make sure that your device stays charged – if it runs out of battery and you can’t turn it on to avail the Service, [Developer/Company name] cannot accept responsibility.
+Along the same lines, I cannot always take responsibility for the way you use the app i.e. You need to make sure that your device stays charged – if it runs out of battery and you can’t turn it on to avail the Service, I cannot accept responsibility.
 
-With respect to [Developer/Company name]’s responsibility for your use of the app, when you’re using the app, it’s important to bear in mind that although we endeavour to ensure that it is updated and correct at all times, we do rely on third parties to provide information to us so that we can make it available to you. [Developer/Company name] accepts no liability for any loss, direct or indirect, you experience as a result of relying wholly on this functionality of the app.
+With respect to mine’s responsibility for your use of the app, when you’re using the app, it’s important to bear in mind that although we endeavour to ensure that it is updated and correct at all times, we do rely on third parties to provide information to us so that we can make it available to you. [Developer/Company name] accepts no liability for any loss, direct or indirect, you experience as a result of relying wholly on this functionality of the app.
 
 At some point, we may wish to update the app. The app is currently available on Android – the requirements for system(and for any additional systems we decide to extend the availability of the app to) may change, and you’ll need to download the updates if you want to keep using the app. [Developer/Company name] does not promise that it will always update the app so that it is relevant to you and/or works with the Android version that you have installed on your device. However, you promise to always accept updates to the application when offered to you, We may also wish to stop providing the app, and may terminate use of it at any time without giving notice of termination to you. Unless we tell you otherwise, upon any termination, (a) the rights and licenses granted to you in these terms will end; (b) you must stop using the app, and (if needed) delete it from your device.
 
 **Changes to This Terms and Conditions**
 
-[I/We] may update our Terms and Conditions from time to time. Thus, you are advised to review this page periodically for any changes. [I/We] will notify you of any changes by posting the new Terms and Conditions on this page.
+I may update our Terms and Conditions from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Terms and Conditions on this page.
 
 These terms and conditions are effective as of 2021-09-08
 
 **Contact Us**
 
-If you have any questions or suggestions about [my/our] Terms and Conditions, do not hesitate to contact [me/us] at Makarenkov.O.V@gmail.com.
+If you have any questions or suggestions about my Terms and Conditions, do not hesitate to contact me at Makarenkov.O.V@gmail.com.
 
 # RUSSIAN version
 
@@ -55,3 +55,19 @@ If you have any questions or suggestions about [my/our] Terms and Conditions, do
 Вы должны знать, что есть определенные вещи, за которые я не несу ответственности. Некоторые функции приложения потребуют активного подключения к Интернету. Соединение может быть Wi-Fi или предоставлено вашим провайдером мобильной сети, но я не могу нести ответственность за то, что приложение не работает с полной функциональностью, если у вас нет доступа к Wi-Fi, и вы этого не исправите.
 
 Если вы используете приложение за пределами зоны, где есть Wi-Fi, помните, что условия соглашения с вашим оператором мобильной связи по-прежнему будут действовать. В результате ваш оператор мобильной связи может взимать с вас плату за передачу данных в течение всего времени соединения при доступе к приложению или другие сборы третьих лиц. Используя приложение, вы принимаете на себя ответственность за любые такие расходы, включая плату за передачу данных в роуминге, если вы используете приложение за пределами своей родной территории (т.е. региона или страны), не отключая роуминг данных. Если вы не являетесь плательщиком счетов для устройства, на котором используете приложение, имейте в виду, что мы предполагаем, что вы получили разрешение от плательщика счетов на использование приложения.
+
+Nак же я не всегда могу взять на себя ответственность за то, как вы используете приложение, т.е. вам нужно убедиться, что ваше устройство остается заряженным - если у него разрядился аккумулятор, и вы не можете включить его, чтобы воспользоваться Сервисом, я не могу быть ответственным за это.
+
+Что касается моей ответственности за использование вами приложения, то, когда вы используете приложение, важно помнить, что, хотя мы прилагаем все усилия, чтобы оно всегда обновлялось и исправлялось, мы полагаемся на третьи стороны в предоставлении информацию для нас, чтобы мы могли сделать ее доступной для вас. Макаренков Олег не несет ответственности за любые убытки, прямые или косвенные, которые вы понесли в результате того, что полностью полагались на эту функциональность приложения.
+
+В какой-то момент мы можем захотеть обновить приложение. В настоящее время приложение доступно для Android - требования к системе (и для любых дополнительных систем, для которых мы решили расширить доступность приложения) могут измениться, и вам нужно будет загрузить обновления, если вы хотите продолжать использовать приложение. Макаренков Олег не обещает, что он всегда будет обновлять приложение, чтобы оно было актуальным для вас и / или работало с той версией Android, которую вы установили на свое устройство. Однако вы обещаете всегда принимать обновления приложения, когда они предлагаются вам. Мы также можем прекратить предоставление приложения и можем прекратить его использование в любое время, не уведомляя вас о прекращении действия. Если мы не сообщим вам иное, при любом прекращении действия (а) права и лицензии, предоставленные вам в соответствии с настоящими условиями, прекратятся; (б) вы должны прекратить использование приложения и (при необходимости) удалить его со своего устройства.
+
+** Изменения в настоящих Условиях **
+
+Я могу время от времени обновлять наши Условия. Таким образом, вам рекомендуется периодически просматривать эту страницу на предмет изменений. Я сообщу вам о любых изменениях, разместив новые Условия использования на этой странице.
+
+Эти условия действуют с 08.09.2021
+
+**Связаться с нами**
+
+Если у вас есть какие-либо вопросы или предложения по поводу моих Условий, не стесняйтесь обращаться ко мне по адресу Makarenkov.O.V@gmail.com.
