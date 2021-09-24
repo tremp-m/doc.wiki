@@ -8,7 +8,7 @@ This page is used to inform visitors regarding my policies with the collection, 
 
 If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, unless otherwise defined in this Privacy Policy.
+The terms used in this Privacy Policy have the same meanings as in our [Terms and Conditions](https://github.com/tremp-m/doc/wiki/Terms-&-Conditions), unless otherwise defined in this Privacy Policy.
 
 **Information Collection and Use**
 
@@ -81,7 +81,7 @@ If you have any questions or suggestions about my Privacy Policy, do not hesitat
 
 Если вы решите использовать мой программный продукт, вы соглашаетесь на сбор и использование информации в рамках этой политики. Личная информация, которую я собираю, используется для предоставления и улучшения программного продукта. Я не буду использовать или передавать эту информацию кому-либо, кроме случаев, описанных в настоящей Политике конфиденциальности.
 
-Термины, используемые в настоящей Политике конфиденциальности, имеют то же значение, что и в наших "Положениях и условиях", если иное не определено в настоящей Политике конфиденциальности.
+Термины, используемые в настоящей Политике конфиденциальности, имеют то же значение, что и в наших [Положениях и условиях](https://github.com/tremp-m/doc/wiki/Terms-&-Conditions), если иное не определено в настоящей Политике конфиденциальности.
 
 **Сбор и использование информации**
 
